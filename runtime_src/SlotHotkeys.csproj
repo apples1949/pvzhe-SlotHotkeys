@@ -7,7 +7,7 @@
   -->
 
   <PropertyGroup>
-    <TargetFramework>net9.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>JTYSlotHotkeys</AssemblyName>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
@@ -19,9 +19,9 @@
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
-    <Version>4.2.3</Version>
-    <AssemblyVersion>4.2.3.0</AssemblyVersion>
-    <FileVersion>4.2.3.0</FileVersion>
+    <Version>4.2.4</Version>
+    <AssemblyVersion>4.2.4.0</AssemblyVersion>
+    <FileVersion>4.2.4.0</FileVersion>
     <NoWarn>$(NoWarn);MSB3277</NoWarn>
     <MSBuildWarningsAsMessages>MSB3277</MSBuildWarningsAsMessages>
     <GodotRefDir Condition="'$(GodotRefDir)' == ''"></GodotRefDir>
